@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="popup" id="popup">
+    <div class="popup-content">
+        <h2 id="winnerText"></h2>
+        <button onclick="resetGame()">Play Again</button>
+    </div>
+</div>
+    <select id="mode" style="margin-bottom:15px;padding:8px;border-radius:8px;">
+    <option value="easy">Easy Mode</option>
+    <option value="hard">Hard Mode</option>
+</select>
+
+    <h1>Rock Paper Scissors</h1>
+
+    <div class="buttons">
+        <button onclick="playGame('Rock')">✊<br>Rock</button>
+        <button onclick="playGame('Paper')">✋<br>Paper</button>
+        <button onclick="playGame('Scissors')">✌️<br>Scissors</button>
+    </div>
+
+    <div class="result" id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+<audio id="winSound" src="win.mp3"></audio>
+<audio id="loseSound" src="lose.mp3"></audio>
+<audio id="tieSound" src="tie.mp3"></audio>
+</html>
