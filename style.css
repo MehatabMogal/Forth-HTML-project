@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#74ebd5, #9face6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main game container */
+.container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Title */
+h1 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+/* Mode dropdown */
+select {
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Game buttons row */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Rock Paper Scissors buttons */
+button {
+    width: 32%;
+    padding: 15px 0;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #4CAF50;
+    color: #ffffff;
+    transition: transform 0.1s ease, background 0.2s ease;
+    touch-action: manipulation;
+}
+
+/* Hover (laptop) */
+button:hover {
+    background: #43a047;
+}
+
+/* Tap / click effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Result text */
+.result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Score display */
+.score {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Reset button */
+.reset {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #ff5252;
+    color: white;
+    cursor: pointer;
+}
+
+.reset:hover {
+    background: #e53935;
+}
+
+/* ===== POPUP STYLES ===== */
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    width: 80%;
+    max-width: 300px;
+    animation: pop 0.3s ease;
+}
+
+.popup-content h2 {
+    margin-bottom: 15px;
+}
+
+.popup-content button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+.popup-content button:hover {
+    background: #43a047;
+}
+
+/* Popup animation */
+@keyframes pop {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Small phone support */
+@media (max-width: 360px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 12px 0;
+    }
+}
